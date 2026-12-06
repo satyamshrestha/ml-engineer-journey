@@ -21,3 +21,9 @@ add = num + 10
 multiply = num*3
 square = num**2
 print(add, multiply, square)
+
+#Task 3 (Array Reshaping)
+new = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])
+three_by_four = new.reshape(3, 4)
+two_by_six = new.reshape(2, 6)
+print(three_by_four, two_by_six)
