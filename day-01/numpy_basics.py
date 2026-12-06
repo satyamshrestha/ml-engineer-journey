@@ -15,3 +15,9 @@ print(num.size, num2.size)
 print(num.dtype, num2.dtype)
 print(num[2])
 print(num2[1, 0])
+
+#Task 2 (Mathematical Operations)
+add = num + 10
+multiply = num*3
+square = num**2
+print(add, multiply, square)
