@@ -11,7 +11,7 @@ print("Dimension(s): ", num.ndim)
 print("Shape: ", num.shape)
 print("Total no. of elements: ", num.size)
 
-#Indexing
+#Indexing & Slicing
 print(num[0, 1])
 print(num[3, 3])
 print(num[1,:])
@@ -21,3 +21,10 @@ print(num[:,2:])
 print(num[1:3,1:3])
 print(num[:, 1::2])
 
+#Aggregation
+print(np.sum(num))
+print(np.mean(num))
+print(np.min(num))
+print(np.max(num))
+print(np.sum(num, axis=0))
+print(np.sum(num, axis=1))
