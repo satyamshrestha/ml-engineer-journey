@@ -12,7 +12,7 @@ print("Shape: ", num.shape)
 print("Total no. of elements: ", num.size)
 
 #Indexing & Slicing
-print(num[0, 1])
+print(num[1, 2])
 print(num[3, 3])
 print(num[1,:])
 print(num[:, 2])
@@ -28,3 +28,9 @@ print(np.min(num))
 print(np.max(num))
 print(np.sum(num, axis=0))
 print(np.sum(num, axis=1))
+
+#Practical Analysis
+print("Average value of each row: ", np.mean(num, axis=1))
+print("Average value of each column: ", np.mean(num, axis=0))
+print("Row with the highest average: ", np.where(np.mean(num, axis=1) == np.max(np.mean(num, axis=1)))[0])  #Or you could use np.argmax(np.mean(num, axis=1))
+print("Column with the highest average: ", np.where(np.mean(num, axis=0) == np.max(np.mean(num, axis=0)))[0])
