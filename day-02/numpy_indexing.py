@@ -32,5 +32,5 @@ print(np.sum(num, axis=1))
 #Practical Analysis
 print("Average value of each row: ", np.mean(num, axis=1))
 print("Average value of each column: ", np.mean(num, axis=0))
-print("Row with the highest average: ", np.where(np.mean(num, axis=1) == np.max(np.mean(num, axis=1)))[0])  #Or you could use np.argmax(np.mean(num, axis=1))
+print("Row with the highest average: ", np.where(np.mean(num, axis=1) == np.max(np.mean(num, axis=1)))[0])  #Or you could use np.argmax(np.mean(num, axis=1)), it returns the first index of the maximum average.
 print("Column with the highest average: ", np.where(np.mean(num, axis=0) == np.max(np.mean(num, axis=0)))[0])
