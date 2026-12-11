@@ -1,0 +1,5 @@
+Aggregation: Summarizing operations like np.sum() np.mean()
+Slicing: Extracting range of elements from an array
+Indexing: Accessing a specific element using it's position(Index)
+Broadcasting: Element-wise operation on arrays with different shapes but compatible dimensions.
+Vectorization: Operations on array without the need of manual element by element loops.
