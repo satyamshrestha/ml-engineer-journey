@@ -60,3 +60,29 @@ at_0, at_2, at_4 = np.split(data, [2, 4])
 print("The array splitted at pos 2: \n", at_2)
 print("The array splitted at pos 4: \n", at_4)
 print("All three sections: \n", at_0, at_2, at_4)
+
+
+# Understanding Application
+'''
+dataset_a = np.array([
+    [1, 10],
+    [2, 20],
+    [3, 30]
+])
+
+dataset_b = np.array([
+    [4, 40],
+    [5, 50],
+    [6, 60]
+])
+
+Without executing anything first, predict the resulting shapes of:
+1. np.concatenate((dataset_a, dataset_b), axis=0)
+   (6, 2)
+2. np.concatenate((dataset_a, dataset_b), axis=1)
+   (3, 4)
+3. np.vstack((dataset_a, dataset_b))
+   (6, 2)
+4. np.hstack((dataset_a, dataset_b))
+   (3, 4)
+'''
