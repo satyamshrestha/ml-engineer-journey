@@ -31,3 +31,22 @@ df["Math_Rank"] = df["Math"].rank(ascending=False)
 df["Science_Rank"] = df["Science"].rank(ascending=False)
 print(df[["Name", "Math", "Math_Rank", "Science", "Science_Rank"]])
 print(df[df.duplicated(subset="Math_Rank", keep=False)])
+
+
+# Conceptual Questions
+'''
+1. What's the difference between sort_values() and sort_index()?
+   sort_values() arranges records based on column values, whereas sort_index() arranges records based on their index labels.
+
+2. Why does sort_values() return a sorted DataFrame without modifying the original by default?
+   Because returning a separate sorted DataFrame preserves the original data's ordering and prevents unintended changes to the original object.
+
+3. When is nlargest() more useful than sorting the entire DataFrame?
+   When we only need a specific number of records with the highest values, as nlargest() retrieves the top N records directly.
+
+4. What's the difference between sorting and ranking?
+   Sorting rearranges records according to their values, whereas ranking assigns numerical positions to records based on their values.
+
+5. Why might two students receive the same rank?
+   Because students with identical values can share a rank, and Pandas assigns them the average of their corresponding ranking positions by default.
+'''
