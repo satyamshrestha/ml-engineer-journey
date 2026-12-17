@@ -41,3 +41,19 @@ print(df.groupby(["Department"]).agg({
     "Salary": "mean",
     "Experience": "mean"
 }))
+
+
+'''
+1. Explain the split-apply-combine process.
+   - Split: divide records into groups.
+   - Apply: perform calculations on each group.
+   - Combine: collect the results into one output.
+2. Why is groupby() useful when analyzing large datasets?
+   groupby() organizes records into groups based on shared values, allowing us to independently analyze each group using aggregation operations.
+3. What's the difference between count() and size()?
+   count() counts the non-null values whereas size() counts the number of rows.
+4. Why would you use agg() instead of calling separate aggregation operations?
+   Because it helps us perform multiple aggregations in one go without needing to operate turn by turn.
+5. What changes when grouping by multiple columns?
+   Groups are formed from the combination of those columns.
+'''
