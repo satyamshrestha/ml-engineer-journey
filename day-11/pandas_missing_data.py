@@ -39,3 +39,15 @@ temperatures = pd.DataFrame({
 temp_df = temperatures
 print("Forward filling:\n", temp_df["Temperature"].ffill())
 print("Backward filling:\n", temp_df["Temperature"].bfill())
+
+
+'''
+1. Why shouldn't missing values automatically be replaced with zero?
+   Missing data represents unknown information, not necessarily zero.
+2. When might dropping rows be preferable to filling missing values?
+   If the missing records are not systematically different from the remaining records.   
+3. Why can the median be more suitable than the mean when data contains extreme outliers?
+   The unusually high value(Outlier) pulls the mean upward. The median, however, is the middle value after sorting. An extreme value at the end doesn't pull that middle position toward itself making it resistant towards extreme outliers.
+4. Why does forward filling make more sense for time-series data than for an unordered customer dataset?
+   Forward filling uses the previous valid observation, which is meaningful in chronological data but not in unordered datasets as in such datasets previous row might have entirely unrelated customer record.
+'''
