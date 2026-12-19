@@ -53,3 +53,18 @@ df["DepartmentCode"] = df["Department"].map({
     "IT": 2
 })
 print(df[["CustomerID", "Age", "Spending", "City", "JoinDate", "JoinYear", "JoinMonth", "Department", "DepartmentCode"]]) # If you want to reorder in the df itself then, df = df[["CustomerID", "Age", "Spending", "City", "JoinDate", "JoinYear", "JoinMonth", "Department", "DepartmentCode"]] and just print df. 
+
+
+'''
+1. Why convert numerical strings before calculations?
+   Numerical strings are treated as text rather than quantities, so they must be converted into numerical data types before performing mathematical operations.
+
+2. Why should invalid numerical values become NaN instead of zero?   
+   Missing values represent unknown information, whereas zero represents a genuine numerical value. Replacing missing values with zero without justification can introduce misleading information.
+
+3. Why extract year and month from datetime columns?
+   Extracting date components makes it easier to group, filter, and analyze records over specific time periods while also creating useful features for machine learning.
+
+4. Why can inconsistent text formatting cause problems?
+   Inconsistent formatting can make identical categories appear different, such as "Seoul" and "seoul", leading to incorrect grouping, filtering, and analysis.
+'''
