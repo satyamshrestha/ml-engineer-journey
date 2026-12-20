@@ -62,3 +62,21 @@ print(copy_customer.join(copy_order))
 
 # Final Comparison
 print("Shapes: ", merged.shape, left.shape, right.shape, outer.shape)  # Because all 4 are merged in different ways. Inner: Only matching keys(present in both df), left: everything from left, right: everything from right, outer: merge both(both matched and unmatched).
+
+
+'''
+1. Why does an inner merge exclude unmatched records?
+   An inner merge retains only records whose keys have matching values in both DataFrames.
+
+2. Why does a left merge preserve customers without orders?
+   A left merge retains every record from the left DataFrame and fills unmatched right-side columns with NaN.
+
+3. What causes multiple rows for the same customer after merging?
+   Repeated keys create multiple matching combinations between records in the two DataFrames.
+
+4. What is the difference between left_on and right_on?
+   left_on specifies the matching key column in the left DataFrame, while right_on specifies the matching key column in the right DataFrame.
+
+5. When would you prefer merge() over concat()?
+   Use merge() when combining related DataFrames based on matching keys, whereas concat() is generally used to stack or combine DataFrames along an axis.
+'''
