@@ -45,26 +45,16 @@ print("Indices of Lowest Score in each subject: ", np.argmin(scores, axis=0))
 
 
 # Conceptual Understanding
-
-"""
+'''
 1. Why does argsort() return indices instead of sorted values?
-   The indices identify the original positions of values in sorted order.
-   They allow us to reorder complete records while preserving relationships
-   between their fields.
+   argsort() returns the original positions of values in sorted order. These indices help us rearrange data while keeping related fields together.
 
 2. When would you use np.unique() with return_counts=True in real-world data analysis?
-   It is useful for frequency analysis, such as counting how often
-   particular categories, values, or labels occur in a dataset.
+   It is used to count how often each unique value appears in a dataset, such as counting categories, labels, or repeated values.
 
-3. Why is sorting each row with axis=1 different from sorting the entire
-   dataset by a particular column?
-   axis=1 sorts values independently within each row.
-   Sorting complete records by a particular column rearranges entire rows
-   according to that column while preserving the relationships between fields.
+3. Why is sorting each row with axis=1 different from sorting the entire dataset by a particular column?
+   axis=1 sorts values within each row independently. Sorting by a column rearranges entire rows based on that column while keeping each row's data together.
 
 4. What happens when multiple elements have the same value during sorting?
-   Equal values appear together in the sorted output.
-   However, NumPy's default sorting does not guarantee that elements
-   with equal sorting keys retain their original relative order.
-   A stable sorting algorithm can preserve that order when necessary.
-"""
+   Equal values appear together in the sorted output. However, their original order is not always preserved. A stable sorting algorithm keeps equal elements in their original order.
+'''
