@@ -1,25 +1,36 @@
 import pandas as pd
 
 data = {
-    "Product": ["Laptop", "Laptop", "Laptop", "Mouse", "Mouse"],
-    "Month": ["Jan", "Jan", "Feb", "Jan", "Feb"],
-    "Sales": [100, 50, 150, 50, 75]
+    "Department": ["Electronics", "Electronics", "Electronics",
+                   "Furniture", "Furniture", "Furniture",
+                   "Clothing", "Clothing", "Clothing"],
+    "Month": ["Jan", "Jan", "Feb",
+              "Jan", "Feb", "Feb",
+              "Jan", "Feb", "Feb"],
+    "Region": ["Seoul", "Busan", "Seoul",
+               "Seoul", "Busan", "Seoul",
+               "Busan", "Seoul", "Busan"],
+    "Revenue": [1200, 800, 1500, 900, 1100, 700, 600, 950, 400]
 }
 
 df = pd.DataFrame(data)
 
-print(df)
-agg_table = df.pivot_table(columns="Month", index="Product", values="Sales", aggfunc="sum")
-print(agg_table)
+revenue_sum = df.pivot_table(index="Department", columns="Month", values="Revenue", aggfunc="sum")
+print(revenue_sum)
 
-print(agg_table.sum(axis=1))
 
-df = df.melt(
-    id_vars=["Product", "Month"],
-    value_vars=["Sales"]
-)
-print(df)
+revenue_avg = df.pivot_table(index="Department", columns="Month", values="Revenue", aggfunc="mean")
+print(revenue_avg)
 
-'''
-Because each index-column combination must identify exactly one value in pivot(). pivot_table() resolves this by applying an aggregation function.
-'''
+
+retain = revenue_sum.reset_index().melt(id_vars="Department", var_name="Month", value_name="Revenue")
+print(retain)
+
+
+stacked = revenue_sum.stack()
+print(stacked)
+
+
+original = stacked.unstack()
+print(original)
+print("Revenue per Department:\n", original.sum(axis=1))
