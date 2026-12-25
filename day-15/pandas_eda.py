@@ -38,3 +38,17 @@ plt.xlabel("Salary (₩M)")
 plt.ylabel("Frequency")
 plt.show()
 # Hence, it is right-skewed.
+
+
+'''
+1. Engineering has the highest employee count,
+   with 5 employees out of 12.
+
+2. Salary is strongly right-skewed because Ryan's
+   unusually high salary of 25M pulls the mean upward.
+
+3. Experience and salary have almost zero linear
+   correlation (0.001) when all observations are included.
+   Without the extreme salary observation, the correlation
+   becomes strongly positive (0.985).
+'''
