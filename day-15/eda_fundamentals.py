@@ -56,3 +56,22 @@ Experience compared with Salary = Bivariate Analysis
 Department compared with Satisfaction = Bivariate Analysis
 Experience, Department, and Salary considered together = Multivariate Analysis
 '''
+
+
+# Initial Findings
+df["Salary (₩M)"].hist()
+plt.xlabel("Salary in Million KRW")
+plt.ylabel("Number of Employees")
+plt.show()
+df["Experience"].hist()
+plt.xlabel("Experience (in years)")
+plt.ylabel("Number of Employees")
+plt.show()
+print(df.groupby(["Department"])["Salary (₩M)"].mean())
+'''
+Experience and Salary do not have any relation cause the most experienced employee with 12 yrs of experience earns less than 4 years of exprienced employee.
+Despite having most number of employees in Engineering Department it earns less than Sales because one employee in Sales Department earns 25M which pulls Sales Department's Salary mean upwards.
+Salary is right-skewed. 
+Experience is has two peaks. 
+The comparison is that Sales are not much satisfied not even a single "high" satisfaction employee whilst Engineering employees are all highly satisfied not even a single "medium" or "low" satisfaction and Marketing is simply okay with 3 employees all falling in distinct high medium and low category.
+'''
